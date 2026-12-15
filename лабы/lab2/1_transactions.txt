@@ -1,0 +1,6 @@
+Три самых крупных проведённых платежа
+   CONTRACTOR STATUS    SUM
+    Acme, Inc     OK 100500
+Umbrella, Inc     OK   1000
+    Acme, Inc     OK    999
+Общая сумма для Umbrella, Inc — 925719

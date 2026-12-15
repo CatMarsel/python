@@ -1,0 +1,5 @@
+        flights   price  weight
+CARGO                          
+Jumbo        50   76795   18709
+Medium      100   36312    9507
+Nimble      500  752588    7545

@@ -1,0 +1,6 @@
+Собственные значения и их кратности
+-sqrt((lambda + 2*mu)/rho) — 1
+sqrt((lambda + 2*mu)/rho) — 1
+-sqrt(mu/rho) — 2
+sqrt(mu/rho) — 2
+0 — 3
